@@ -21,11 +21,11 @@ COLORS:
 <div class="mx-auto p-2" style="font-family:monospace; max-width:800px; background-color:#000">
 	    
  
-<p class="text-center mb-3"><i class="fas fa-sharp fa-satellite-dish"></i> Sin here! Checking in. </p>
+<p class="text-center mb-3"><i class="fas fa-sharp fa-satellite-dish"></i>Ding Ding Ding! Room service?</p>
 		
 <div class="card rounded-0 mb-n1" style="border:2px solid #fff; background:#000">
 
-<div class="text-center p-1" style="font-size:1.5rem"> 5inatra </div>
+<div class="text-center p-1" style="font-size:1.5rem">I go by Sin or in some cases Simmon!</div>
 			
 </div>
 		
@@ -54,7 +54,7 @@ COLORS:
 				  
 <div class="mb-2"><b>Sin. he/him. 20!</b></div>
 					
-<p class="text-justify">I'm Sin! I usually go online here to sit with friends and make ponies, feel free to c+h if my name says so!</p>
+<p class="text-justify">I usually go online here to sit with friends and make ponies, feel free to c+h if my name says so!</p>
 					
 <p class="text-justify">I love my bf! Usually I don't mess with ships, but don't be scared to mention them around me!</p>
 					
